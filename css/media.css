@@ -1,0 +1,423 @@
+@media screen and (max-width: 1200px) {
+  .container {
+    width: 95%;
+  }
+
+  header .container {
+    width: calc(95% + 2rem);
+  }
+  header .header-content > ul,
+  header .subscribe {
+    display: none;
+  }
+  header .menu-bar {
+    display: flex;
+  }
+
+  .latest-articles .articles-col .card-content .article-info > div {
+    width: 50%;
+  }
+
+  .authors .authors-cards .card {
+    width: 48%;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .hero .container {
+    flex-direction: column;
+    row-gap: 70px;
+    align-items: flex-start;
+  }
+  .hero .img-col,
+  .hero .col {
+    width: 100%;
+  }
+  .hero .img-col .image {
+    rotate: 0deg;
+  }
+
+  .latest-articles .container {
+    flex-direction: column;
+  }
+  .latest-articles .articles-col,
+  .latest-articles .sidebar-col {
+    width: 100%;
+  }
+  .latest-articles .articles-col .articles .article-card {
+    flex-direction: column;
+  }
+  .authors .authors-cards .card {
+    width: 100%;
+  }
+
+  .community .container {
+    flex-direction: column;
+  }
+  .community .community-col,
+  .community .rebels-col {
+    width: 100%;
+  }
+
+  .footer .about {
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+  .footer .newsletter {
+    width: 75%;
+  }
+  .footer .copyright {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  header .header-content {
+    padding: 10px 20px;
+  }
+  header .logo a {
+    font-size: 26px;
+  }
+  header .menu-bar .menu-icon {
+    font-size: 20px;
+    width: 40px;
+    height: 40px;
+  }
+  header .menu-bar .menu .menu-title h3 {
+    font-size: 20px;
+  }
+  header .menu-bar .menu .menu-title .close {
+    width: 38px;
+    height: 38px;
+  }
+  header .menu-bar .menu ul li a {
+    font-size: 17px;
+  }
+  header .menu-bar .menu .subscribe-mob a {
+    font-size: 16px;
+    padding: 12px 32px;
+  }
+
+  .hero .content-col .trend {
+    font-size: 12px;
+  }
+  .hero .content-col h1 {
+    font-size: 60px;
+  }
+  .hero .content-col p {
+    font-size: 20px;
+  }
+  .hero .content-col .hero-btns button {
+    font-size: 17px;
+    padding: 15px 25px;
+  }
+
+  .latest-articles .articles-col .articles-title h2 {
+    font-size: 40px;
+  }
+  .latest-articles .articles-col .articles .article-card .card-img img {
+    height: 110px;
+    width: 150px;
+  }
+  .latest-articles .articles-col .article-card .card-content h3 {
+    font-size: 20px;
+  }
+  .latest-articles .articles-col .article-card .card-content p {
+    font-size: 16px;
+  }
+  .latest-articles .articles-col .card-content .article-info {
+    font-size: 12px;
+  }
+  .latest-articles .articles-col .load-more button {
+    font-size: 17px;
+    padding: 14px 42px;
+  }
+  .latest-articles .sidebar-col h2 {
+    font-size: 26px;
+  }
+  .latest-articles .sidebar-col .trending .trend-order .trend h4 {
+    font-size: 16px;
+  }
+  .latest-articles .sidebar-col .trending .trend-order .trend span {
+    font-size: 12px;
+  }
+  .latest-articles .sidebar-col .categories div {
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+
+  .section-title h2 {
+    font-size: 40px;
+  }
+  .section-title span {
+    font-size: 17px;
+  }
+
+  .authors .authors-cards .card .content h3 {
+    font-size: 26px;
+  }
+  .authors .authors-cards .card .content span,
+  .authors .authors-cards .card .content p {
+    font-size: 14px;
+  }
+  .authors .authors-cards .card .content .social a {
+    padding: 10px;
+  }
+
+  .community .community-col h3 {
+    font-size: 30px;
+  }
+  .community .community-col p {
+    font-size: 17px;
+  }
+  .community .community-col .rows-comm .row-comm {
+    font-size: 15.5px;
+  }
+  .community .community-col .rows-comm .row-comm .icon {
+    font-size: 16px;
+  }
+  .community .community-col .join button {
+    font-size: 20px;
+    padding: 20px 40px;
+  }
+  .community .rebels-col h3 {
+    font-size: 26px;
+  }
+  .community .rebels-col .cards .card q {
+    font-size: 16px;
+  }
+
+  .footer .categories,
+  .footer .newsletter {
+    width: 100%;
+  }
+  .footer .about .logo h2 {
+    font-size: 26px;
+  }
+  .footer .about .logo .icon {
+    padding: 14px;
+    font-size: 20px;
+  }
+  .footer p {
+    font-size: 16px;
+  }
+  .footer h3 {
+    font-size: 21px;
+  }
+  .footer .categories ul li a {
+    font-size: 16px;
+  }
+  .footer .newsletter input {
+    padding: 14px;
+    font-size: 16px;
+  }
+  .footer .newsletter button {
+    padding: 14px;
+    font-size: 16px;
+  }
+  .footer .copyright ul li a {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .section {
+    padding: 50px 0;
+  }
+  .section-title {
+    margin-bottom: 70px;
+  }
+  .section-title h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+  }
+  .section-title span {
+    font-size: 15px;
+  }
+
+  .container,
+  header .container {
+    width: 100%;
+  }
+  header .logo a {
+    font-size: 22px;
+  }
+  header .menu-bar .menu-icon {
+    font-size: 16px;
+  }
+  header .menu-bar .menu .menu-title h3 {
+    font-size: 18px;
+  }
+  header .menu-bar .menu .menu-title .close {
+    font-size: 14px;
+    width: 35px;
+    height: 35px;
+  }
+  header .menu-bar .menu ul li a {
+    font-size: 14px;
+  }
+
+  .hero {
+    padding-top: 120px;
+  }
+  .hero .content-col .trend {
+    font-size: 10px;
+    margin-bottom: 12px;
+  }
+  .hero .content-col h1 {
+    font-size: 50px;
+  }
+  .hero .content-col p {
+    font-size: 16px;
+    margin: 20px 0 30px;
+  }
+  .hero .content-col .hero-btns {
+    flex-wrap: wrap;
+    row-gap: 20px;
+  }
+  .hero .content-col .hero-btns button {
+    font-size: 14px;
+    padding: 12px 22px;
+  }
+  .hero .img-col {
+    height: 250px;
+  }
+  .hero .img-col span {
+    font-size: 12px;
+    padding: 6px 12px;
+    top: -10px;
+    right: -10px;
+  }
+
+  .latest-articles .articles-col .articles-title h2 {
+    font-size: 36px;
+  }
+  .latest-articles .articles-col .articles-title .sub-title {
+    display: none;
+  }
+  .latest-articles .articles-col .articles .article-card .card-img img {
+    height: 96px;
+    width: 120px;
+  }
+  .latest-articles .articles-col .article-card .card-content .category {
+    font-size: 9px;
+  }
+  .latest-articles .articles-col .article-card .card-content h3 {
+    font-size: 18px;
+    margin: 10px 0 5px;
+  }
+  .latest-articles .articles-col .article-card .card-content p {
+    font-size: 13px;
+  }
+  .latest-articles .articles-col .card-content .article-info {
+    font-size: 10px;
+  }
+  .latest-articles .articles-col .card-content .article-info > div {
+    width: 100%;
+  }
+  .latest-articles .articles-col .load-more button {
+    font-size: 15px;
+    padding: 12px 36px;
+  }
+  .latest-articles .sidebar-col h2 {
+    font-size: 22px;
+  }
+  .latest-articles .sidebar-col .trending .trend-order h3 {
+    font-size: 27px;
+  }
+  .latest-articles .sidebar-col .trending .trend-order .trend h4 {
+    font-size: 13.5px;
+    margin-bottom: 0;
+  }
+  .latest-articles .sidebar-col .trending .trend-order .trend span {
+    font-size: 10.5px;
+  }
+  .latest-articles .sidebar-col .categories div {
+    font-size: 12px;
+    padding: 9px 12px;
+  }
+
+  .authors .authors-cards .card .image {
+    width: 100px;
+  }
+  .authors .authors-cards .card::before {
+    font-size: 9px;
+    padding: 3px 6px;
+  }
+  .authors .authors-cards .card .content h3 {
+    font-size: 22px;
+  }
+  .authors .authors-cards .card .content span,
+  .authors .authors-cards .card .content p {
+    font-size: 12px;
+  }
+  .authors .authors-cards .card .content .social a {
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .community .community-col h3 {
+    font-size: 24px;
+  }
+  .community .community-col p {
+    font-size: 15px;
+    padding: 12px;
+  }
+  .community .community-col .rows-comm .row-comm {
+    font-size: 13.5px;
+  }
+  .community .community-col .rows-comm .row-comm .icon {
+    font-size: 12px;
+    padding: 9px;
+  }
+  .community .community-col .join button {
+    font-size: 18px;
+    padding: 18px 36px;
+  }
+  .community .rebels-col h3 {
+    font-size: 22px;
+  }
+  .community .rebels-col .cards .card q {
+    font-size: 13px;
+  }
+  .community .rebels-col .cards .card .author .prof {
+    width: 36px;
+    height: 36px;
+  }
+  .community .rebels-col .cards .card .author .info h4 {
+    font-size: 13px;
+  }
+  .community .rebels-col .cards .card .author .info span {
+    font-size: 10px;
+  }
+
+  .footer .about .logo .icon {
+    padding: 12px;
+    font-size: 18px;
+  }
+  .footer .about .logo h2 {
+    font-size: 22px;
+  }
+  .footer p {
+    font-size: 13px;
+  }
+  .footer h3 {
+    font-size: 18px;
+  }
+  .footer .categories ul li a {
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+  .footer .newsletter input {
+    padding: 12px;
+    font-size: 13px;
+  }
+  .footer .newsletter button {
+    padding: 14px;
+    font-size: 13px;
+  }
+  .footer .copyright ul li a {
+    font-size: 12px;
+  }
+}
